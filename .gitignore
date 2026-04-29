@@ -1,0 +1,10 @@
+.env
+.env.*
+node_modules/
+.npm-cache/
+output/
+agent-sessions/
+*.log
+*.tsbuildinfo
+coverage/
+dist/
